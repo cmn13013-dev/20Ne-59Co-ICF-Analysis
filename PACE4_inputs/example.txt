@@ -1,0 +1,38 @@
+PACE4 INPUT FILE EXAMPLE
+20Ne + 59Co AT 62.9 MeV
+========================
+
+Projectile Information:
+  Element: Neon
+  Z = 10  (Atomic number)
+  A = 20  (Mass number)
+
+Target Information:
+  Element: Cobalt
+  Z = 27  (Atomic number)
+  A = 59  (Mass number)
+
+Energy (Lab frame): 62.9 MeV
+
+Fusion Model: Bass
+Model Parameters:
+  Radius parameter: r0 = 1.2 fm
+  Diffuseness: a = A/10 = 7.9 fm
+  
+Calculation: Complete Fusion Cross-section
+
+Output: σ_CF (PACE4)
+
+Physical Model:
+  Sharp cutoff approximation
+  Transmission coefficients calculated from optical model
+  Compound nucleus: 79Rb*
+
+Reference:
+  A. Gavron, Phys. Rev. C 21, 230 (1980)
+  Bass fusion model for heavy-ion reactions
+
+Notes:
+- Parameters hold for all energies in this study
+- Same parameters used for all 20Ne + 59Co energies
+- Energy range: 62.9 - 150.2 MeV
