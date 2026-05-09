@@ -1,0 +1,38 @@
+COMPLET INPUT FILE EXAMPLE
+20Ne + 59Co AT 62.9 MeV
+=========================
+
+Projectile: 20Ne (Z=10, A=20)
+Target: 59Co (Z=27, A=59)
+Energy (Lab): 62.9 MeV
+
+Pre-equilibrium Model: Exciton Model (Griffin-Blann)
+
+COMPLET Code Parameters:
+  K = 16      Critical exciton number
+  n0 = 20     Nucleon-nucleon interaction parameter
+  MFP = 1     Mean free path parameter
+
+Reaction Type: Heavy-ion induced nuclear reaction
+
+Output: Pre-equilibrium (PE) emission cross-sections
+
+Physics Model:
+  Exciton cascade mechanism
+  Particle emission before full equilibration
+  Nucleon-nucleon collisions described via exciton model
+  Differential emission rates from excited composite system
+
+Reference:
+  J. Ernst, COMPLET code library
+  Institute for Solid State and Nuclear Physics, Germany, 1997
+  
+  Based on:
+  J.J. Griffin, Phys. Rev. Lett. 17, 478 (1966)
+  M. Blann, Annu. Rev. Nucl. Sci. 25, 123 (1975)
+  M. Blann, Phys. Rev. Lett. 27, 337 (1971)
+
+Notes:
+- Same parameters used for all energies: 62.9 - 150.2 MeV
+- Parameters optimized for 20Ne + 59Co system
+- Non-equilibrium emission calculated for all residues
