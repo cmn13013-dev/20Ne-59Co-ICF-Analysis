@@ -1,0 +1,52 @@
+EXFOR DATABASE INFORMATION
+20Ne + 59Co EXPERIMENTAL DATA
+==============================
+
+Primary Reference:
+  D. Singh et al., Phys. Rev. C 83, 054604 (2011)
+  Experimental study at IUAC New Delhi
+
+Database: EXFOR (Experimental Nuclear Reaction Data)
+  Official database: https://www-nds.iaea.org/exfor
+  Maintained by: IAEA Nuclear Data Section
+
+EXFOR Entry IDs Used in This Study:
+  D6185002  → 76Kr channel
+  D6185003  → 77Kr channel
+  D6185004  → 77Br channel
+  D6185009  → 76Br channel
+  D6185010  → 76Se channel
+  D6185016  → 75Se channel
+  D6185019  → 72As channel
+
+Experimental Setup (IUAC New Delhi):
+  Technique: Stacked-foil activation with gamma-ray spectroscopy
+  Target: Metallic Cobalt foils (200–400 μg/cm²) on Pb backings
+  Beam: 20Ne ions accelerated in Pelletron accelerator
+  Detection: Gamma-ray spectroscopy with HPGe detectors
+
+Energy Range: 62.9 - 150.2 MeV
+
+Measured Residues: 14 channels
+  - 4 no-alpha channels (CF products)
+  - 4 single-alpha channels (PE products)
+  - 4 two-alpha channels (ICF products)
+  - 2 three-alpha channels (ICF products)
+
+Experimental Uncertainties: 8% (high energies) to 20% (low energies)
+  Sources: gamma-ray statistics, target thickness, detector efficiency, contamination
+
+How to Access Data:
+  1. Visit: https://www-nds.iaea.org/exfor/
+  2. Search: "20Ne + 59Co"
+  3. Select: D6185002 through D6185019
+  4. Download: Cross-section data in tabular format
+
+Data Quality:
+  - Peer-reviewed publication
+  - Widely cited in literature
+  - Used for multiple independent studies
+  - Complete excitation functions provided
+
+This work uses EXFOR data exactly as published in the primary reference
+(D. Singh et al., Phys. Rev. C 83, 054604, 2011) without modification.
